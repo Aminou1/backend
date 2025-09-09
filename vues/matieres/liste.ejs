@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matiere</title>
+      <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #f9f9f9;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    form {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    input[type="text"] {
+      padding: 8px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      padding: 8px 15px;
+      background-color: #007BFF;
+      border: none;
+      border-radius: 5px;
+      color: white;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    table {
+      width: 80%;
+      margin: 0 auto;
+      border-collapse: collapse;
+      background: white;
+      box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+    }
+
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #007BFF;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    tr:hover {
+      background-color: #e9f3ff;
+    }
+
+    a {
+      text-decoration: none;
+      color: #007BFF;
+      margin: 0 5px;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .no-result {
+      text-align: center;
+      padding: 15px;
+      color: red;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+    <h1>Liste des matieres</h1>
+ <!-- Formulaire de recherche -->
+    <form method="GET" action="/recherches">
+        <input type="text" name="q" value="<%= typeof search !== 'undefined' ? search : '' %>" placeholder="Rechercher une matiere...">
+        <button type="submit">Rechercher</button>
+    </form>
+
+    <br>
+    <table border="1">
+        <tr>
+            <th>#</th>
+            <th>LIBELLE</th>
+            <th>DESCRIPTION</th>
+            <th>ACTIONS</th>
+        </tr>
+       <% if (matieres.length > 0) { %>
+      <% matieres.forEach(ens => { %>
+<tr>
+            <td><%= ens.id %></td>
+            <td><%= ens.libelle %></td>
+            <td><%= ens.description %></td>
+            <td>
+                <a href="/matiere/form-edit/<%= ens.id %>">Modifier</a>
+                <a href="/matiere/delete/<%= ens.id %>"  style="color:red;">Supprimer</a>
+            </td>
+        </tr>
+
+
+
+      <% }) }
+        %>
+        
+    </table>
+
+</body>
+</html>

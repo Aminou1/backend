@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form matiere</title>
+</head>
+<body>
+    <h1>Form edit matiere</h1>
+
+    <form action="/matiere/edit" method="post">
+         <input type="hidden" name="id" value="<%= matiere.id %>" required> 
+        <label for="libelle">LIBELLE</label>
+        <input type="text" name="libelle" value="<%= matiere.libelle %>" required> <br>
+
+        <label for="description">DESCRIPTION</label>
+        <input type="text" name="description" value="<%= matiere.description %>" required> <br>
+        <input type="submit" value="MODIFIER">
+    </form>
+</body>
+</html>

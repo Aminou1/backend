@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form enseignant</title>
+</head>
+<body>
+    <h1>Form edit enseignant</h1>
+
+
+
+    <form action="/enseignant/edit" method="post">
+         <input type="hidden" name="id" value="<%= enseignant.id %>" required> 
+        <label for="nom">NOM</label>
+        <input type="text" name="nom" value="<%= enseignant.nom %>" required> <br>
+
+        <label for="nom">PRENOM</label>
+        <input type="text" name="prenom" value="<%= enseignant.prenom %>" required> <br>
+
+        <label for="nom">TELEPHONE</label>
+        <input type="number" name="telephone" value="<%= enseignant.telephone %>" required> <br>
+
+        <label for="nom">ADRESSE</label>
+        <input type="text" name="adresse" value="<%= enseignant.adresse %>" required> <br>
+
+        <input type="submit" value="MODIFIER">
+    </form>
+
+
+
+</body>
+</html>

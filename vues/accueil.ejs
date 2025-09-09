@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .container {
+      text-align: center;
+      background: white;
+      padding: 40px;
+      border-radius: 10px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      width: 400px;
+    }
+
+    h1 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    p {
+      margin-bottom: 30px;
+      color: #666;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px;
+      margin: 10px 0;
+      text-decoration: none;
+      font-size: 16px;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn-blue {
+      background: #007BFF;
+    }
+    .btn-blue:hover {
+      background: #0056b3;
+    }
+
+    .btn-green {
+      background: #28a745;
+    }
+    .btn-green:hover {
+      background: #1e7e34;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bienvenue 👋</h1>
+    <p>Choisissez une option pour consulter les données :</p>
+    <a href="/enseignants" class="btn btn-blue">📘 Consulter les enseignants</a>
+    <a href="/matieres" class="btn btn-green">📗 Consulter les matières</a>
+  </div>
+</body>
+</html>
